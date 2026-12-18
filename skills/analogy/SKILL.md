@@ -55,12 +55,12 @@ Use this structure, in this order:
 - A one-liner from a different Source
 - A one-liner from another different Source
 
-**Delivery tip:** (optional) One sentence on how to land it in this Situation.
+**Delivery tip:** One sentence on how to land it in this Situation.
 ```
 
 The one-liner is what the user says out loud first, and listeners stop tracking a spoken sentence after about twenty words. Put the core image there and let the Mapping and Paste-ready carry the detail; if the sentence needs a colon or a semicolon to finish, it is two sentences squeezed into one.
 
-Add the delivery tip only when the Situation calls for one, such as acknowledging disappointment before reframing it, or pairing the analogy with a concrete breakdown or numbers the Audience will ask for. Leave it out when there is nothing Situation-specific to say: generic advice ("know your audience") is noise.
+Always end with the delivery tip, and make it specific to this Situation: what to say or bring so this Audience accepts the analogy. Good tips name a move, such as acknowledging disappointment before reframing it, bringing the numbers the Audience will ask for, or having the Breaking point ready for the obvious objection. Generic advice ("know your audience", "keep it simple") wastes the line.
 
 Keep it tight. The user is in the middle of a conversation or a message and needs something usable now, not an essay about analogies.
 
