@@ -1,0 +1,14 @@
+{
+  "name": "renko7",
+  "owner": {
+    "name": "renko7"
+  },
+  "description": "renko7's custom agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "renko-skills",
+      "source": "./",
+      "description": "Custom agent skills by renko7."
+    }
+  ]
+}

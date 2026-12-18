@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: unclear-target-ask-first
+expected_outcome: |
+  The Target is unclear, so the response asks one short question to identify what is being explained instead of producing an analogy.

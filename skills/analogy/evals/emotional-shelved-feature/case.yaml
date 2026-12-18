@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: emotional-shelved-feature
+expected_outcome: |
+  An analogy that respects the team's feelings and makes the case that the shelved work still has value, with a paste-ready version suitable for saying to the team.

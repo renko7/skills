@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-goal-compound-interest
+expected_outcome: |
+  The Goal is inferred and marked as assumed; the Audience (a 12-year-old) is taken as given. The Source comes from a 12-year-old's world.

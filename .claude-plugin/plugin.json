@@ -1,0 +1,9 @@
+{
+  "name": "renko-skills",
+  "version": "0.1.0",
+  "description": "Custom agent skills by renko7.",
+  "repository": "https://github.com/renko7/skills",
+  "skills": [
+    "./skills/analogy"
+  ]
+}

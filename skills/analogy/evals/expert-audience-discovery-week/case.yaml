@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: expert-audience-discovery-week
+expected_outcome: |
+  A Source drawn from senior engineers' own experience (for example debugging or design work), not a simplified analogy aimed at a lay audience.
