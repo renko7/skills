@@ -16,6 +16,8 @@ Pull the Target, Audience and Goal out of the user's input.
 - **Target unclear** (you couldn't say what is being explained, as in "help me explain the thing to Sarah"): ask one short question to pin it down, and stop there. An analogy for a guessed Target wastes the user's time.
 - **Audience or Goal missing**: infer the most plausible one from the Target and any clues in the input, and mark it *(assumed)*. Answer straight away rather than asking: rerunning with a correction is cheaper for the user than a round of questions.
 
+*(assumed)* tells the user "check this, I made it up". Use it only for an element the input never mentions. When the input names it ("my team", "my manager") and you add detail ("engineers, design and product"), it is given, not assumed: marking it would make the user second-guess something they told you.
+
 The Goal shapes the analogy more than it seems to. "Explain the migration" and "get my manager to stop pushing for Friday" share a Target, but the second needs a Source in which rushing visibly causes damage.
 
 ## 2. Choose the Source
@@ -37,10 +39,10 @@ Use this structure, in this order:
 ```markdown
 **Situation**
 - **Target:** …
-- **Audience:** … (add *(assumed)* if you inferred it)
-- **Goal:** … (add *(assumed)* if you inferred it)
+- **Audience:** … (add *(assumed)* only if the input never mentions one)
+- **Goal:** … (add *(assumed)* only if the input never mentions one)
 
-**Analogy:** One sentence the user could say in one breath.
+**Analogy:** One short sentence, 20 words at most, that the user could say in one breath.
 
 **Mapping**
 - Source part → Target part (2–4 bullets, each a relationship that serves the Goal)
@@ -52,7 +54,13 @@ Use this structure, in this order:
 **Alternatives**
 - A one-liner from a different Source
 - A one-liner from another different Source
+
+**Delivery tip:** (optional) One sentence on how to land it in this Situation.
 ```
+
+The one-liner is what the user says out loud first, and listeners stop tracking a spoken sentence after about twenty words. Put the core image there and let the Mapping and Paste-ready carry the detail; if the sentence needs a colon or a semicolon to finish, it is two sentences squeezed into one.
+
+Add the delivery tip only when the Situation calls for one, such as acknowledging disappointment before reframing it, or pairing the analogy with a concrete breakdown or numbers the Audience will ask for. Leave it out when there is nothing Situation-specific to say: generic advice ("know your audience") is noise.
 
 Keep it tight. The user is in the middle of a conversation or a message and needs something usable now, not an essay about analogies.
 
@@ -65,7 +73,7 @@ Input: "I need my CFO to approve two sprints of cleanup on our codebase instead 
 - **Audience:** The CFO
 - **Goal:** Approve the two sprints without seeing them as lost output
 
-**Analogy:** Our codebase is carrying a high-interest credit card balance: we've only been paying the minimum, and the interest now eats a third of every sprint.
+**Analogy:** Our codebase is a credit card we've only ever paid the minimum on.
 
 **Mapping**
 - Shortcuts taken to ship faster → purchases put on credit
@@ -80,3 +88,5 @@ Input: "I need my CFO to approve two sprints of cleanup on our codebase instead 
 **Alternatives**
 - It's a restaurant kitchen that never gets deep-cleaned: each new dish takes longer because the cooks are working around yesterday's mess.
 - It's deferred maintenance on a building: skipping it looks cheap this quarter and costs far more when the roof goes.
+
+**Delivery tip:** Bring a rough figure for the "interest" (for example, how many days last sprint went to working around old code); a CFO will ask for one.
